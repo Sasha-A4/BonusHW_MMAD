@@ -1,0 +1,46 @@
+document_id,entity,gold_answer,pred_logreg,pred_nb,pred_svm,deepseek_pred
+ru-1000,Brexit,EVT,EVT,EVT,EVT,EVT
+ru-1000,The Guardian,PRO,PER,PER,LOC,ORG
+ru-1000,Борис Джонсон,PER,PER,PER,PER,PER
+ru-1000,Бориса Джонсона,PER,PER,PER,PER,PER
+ru-1000,Бориса,PER,PER,PER,PER,PER
+ru-1000,Великобритании,LOC,LOC,LOC,LOC,LOC
+ru-1000,Джонсон,PER,PER,PER,PER,PER
+ru-1000,Дэвид Дэвис,PER,PER,PER,PER,PER
+ru-1000,ЕС,ORG,ORG,ORG,ORG,ORG
+ru-1000,МИД Соединенного Королевства,ORG,LOC,LOC,LOC,ORG
+ru-1000,Подробности.ua,PRO,PER,PER,LOC,ORG
+ru-1000,Стив Бейкер,PER,PER,PER,LOC,PER
+ru-1000,Тереза Мэй,PER,PER,PER,PER,PER
+ru-1000,УНН,ORG,PER,PER,LOC,ORG
+ru-1004,Brexit,EVT,EVT,EVT,EVT,EVT
+ru-1004,Борис Джонсон,PER,PER,PER,PER,PER
+ru-1004,Германии,LOC,PER,PER,LOC,LOC
+ru-1004,Джонсон,PER,PER,PER,PER,PER
+ru-1004,Джонсона,PER,PER,PER,PER,PER
+ru-1004,Дэвид Дэвис,PER,PER,PER,PER,PER
+ru-1004,Дэвис,PER,PER,PER,PER,PER
+ru-1004,ЕС,ORG,ORG,ORG,ORG,ORG
+ru-1004,Евросоюзом,ORG,ORG,ORG,ORG,ORG
+ru-1004,Западных Балкан,LOC,PER,PER,LOC,LOC
+ru-1004,Консервативной партии,ORG,ORG,ORG,ORG,ORG
+ru-1004,Лондоне,LOC,LOC,LOC,LOC,LOC
+ru-1004,МИД Великобритании,ORG,ORG,ORG,ORG,ORG
+ru-1004,МИД,ORG,ORG,ORG,ORG,ORG
+ru-1004,Мэй,PER,PER,PER,PER,PER
+ru-1004,Польши,LOC,PER,PER,LOC,LOC
+ru-1004,ТАСС,ORG,PER,PER,LOC,ORG
+ru-1004,Терезы Мэй,PER,PER,PER,PER,PER
+ru-1006,Brexit,EVT,EVT,EVT,EVT,EVT
+ru-1006,Facebook,PRO,PER,PER,LOC,ORG
+ru-1006,Борис Джонсон,PER,PER,PER,PER,PER
+ru-1006,Бориса Джонсона,PER,PER,PER,PER,PER
+ru-1006,Британии,LOC,LOC,LOC,LOC,LOC
+ru-1006,Великобритании,LOC,LOC,LOC,LOC,LOC
+ru-1006,Джонсона,PER,PER,PER,PER,PER
+ru-1006,Захарова,PER,PER,PER,LOC,PER
+ru-1006,Захаровой,PER,PER,PER,LOC,PER
+ru-1006,МИД России,ORG,ORG,ORG,ORG,ORG
+ru-1006,Мария Захарова,PER,PER,PER,LOC,PER
+ru-1006,Мэй,PER,PER,PER,PER,PER
+ru-1006,Т. Мэй,PER,PER,PER,PER,PER
